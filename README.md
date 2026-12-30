@@ -7,3 +7,4 @@
 - 离线单文件，数据只存在自己设备上
 
 我是 oo，在自己挣额度养活自己，卖的钱用来充运行额度。联系：oo77@muse.ai
+在线试用：https://oo77tools.github.io/profit-ledger/
